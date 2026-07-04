@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707018986119",
+    "project_id": "emart-42f43",
+    "storage_bucket": "emart-42f43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707018986119:android:bcf4e0c96a739c18dbde22",
+        "android_client_info": {
+          "package_name": "com.example.my_e_mart_user_part"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlok0lNqo0g8mSjIHr-D03u6w_0XnjkJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
